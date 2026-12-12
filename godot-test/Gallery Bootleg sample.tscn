@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bnensm6e4btud"]
+
+[ext_resource type="Texture2D" uid="uid://dp3wxqjuu1rp6" path="res://Bootleg Caine.png" id="1_s2yoj"]
+
+[node name="Node2D" type="Node2D" unique_id=865341239]
+
+[node name="Artwork Bootleg by ME" type="Sprite2D" parent="." unique_id=1072906771]
+position = Vector2(449.375, 324.50003)
+scale = Vector2(0.22304878, 0.22256947)
+texture = ExtResource("1_s2yoj")

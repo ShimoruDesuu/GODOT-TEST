@@ -6,7 +6,6 @@
 [ext_resource type="Texture2D" uid="uid://b0kghthdvet2s" path="res://Ragatha's blue.png" id="4_n1v17"]
 
 [node name="Node2D" type="Node2D" unique_id=460336149]
-position = Vector2(-3, 3)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=154777931]
 position = Vector2(-290, -294)
