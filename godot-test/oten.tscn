@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dsntkirqgoaoo" path="res://Smiley.svg.png" id="2_jr78q"]
 
 [node name="Node2D" type="Node2D" unique_id=460336149]
+position = Vector2(-3, 3)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=154777931]
 position = Vector2(-290, -294)
