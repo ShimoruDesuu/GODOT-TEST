@@ -5,5 +5,5 @@
 [node name="Node2D" type="Node2D" unique_id=460336149]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=154777931]
-position = Vector2(-288, 274)
+position = Vector2(-290, -294)
 texture = ExtResource("1_6tom4")
